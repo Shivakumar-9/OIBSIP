@@ -114,19 +114,19 @@
 ------------------------------------------------------------------------------------------------------------------------
 8. Screenshots
 - Voice Assistant Running
-<img width="1007" height="287" alt="Voice Assistant Running" src="https://github.com/user-attachments/assets/94e12b32-f3e5-42e5-96f9-105cc454dd33" />
+<img width="1007" height="287" alt="t1 Voice Assistant Running" src="https://github.com/user-attachments/assets/a2ef0810-4c0f-4afd-8c2f-2983463f607e" />
 
 
 - Weather Information
-<img width="915" height="305" alt="Weather Information" src="https://github.com/user-attachments/assets/ff1b4b19-a2c8-4fb7-bf86-76c462462182" />
+<img width="915" height="305" alt="t1 Weather Information" src="https://github.com/user-attachments/assets/40dec5b1-a11c-4abd-b495-e2d409bd5bae" />
 
 
 - Reminder Functionality
-<img width="997" height="450" alt="Reminder Functionality" src="https://github.com/user-attachments/assets/f57f8c8a-ba59-434d-8205-b061ddcba756" />
+<img width="997" height="450" alt="t1 Reminder Functionality" src="https://github.com/user-attachments/assets/695ef04a-08e6-40a6-9d6f-1b3202bdfac9" />
 
 
 - Custom Commands
-<img width="548" height="150" alt="Custom Commands" src="https://github.com/user-attachments/assets/e17ed0a8-3bf0-414f-a414-afd9f3944609" />
+<img width="548" height="150" alt="t1 Custom Commands" src="https://github.com/user-attachments/assets/26467e36-8634-4d91-9e47-c62afb903796" />
 
 ------------------------------------------------------------------------------------------------------------------------
 9. Workflow
