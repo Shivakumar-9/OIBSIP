@@ -199,22 +199,28 @@
 ----------------------------------------------------------------------------------------------------------------------------
 20. Screenshots
 - Authentication Screen
-(Add Screenshot)
+<img width="1022" height="735" alt="t5 Login Form" src="https://github.com/user-attachments/assets/7e7fdd99-c8f6-4c04-bcdd-51391607f256" />
+
 
 - Login Form
-(Add Screenshot)
+<img width="1022" height="735" alt="t5 Login Form" src="https://github.com/user-attachments/assets/c747d164-eb52-446f-8087-d1d65e677cd3" />
+
 
 - Chat Dashboard
-(Add Screenshot)
+<img width="1016" height="737" alt="t5 Chat Dashboard" src="https://github.com/user-attachments/assets/845384cc-2f1c-49d7-ab70-454f387bedac" />
+
 
 - Room Management
-(Add Screenshot)
+<img width="1027" height="733" alt="t5 Room Management" src="https://github.com/user-attachments/assets/b4861f1b-34f0-43a2-b21a-1588276b3c5e" />
+
 
 - Real-Time Messaging
-(Add Screenshot)
+<img width="1811" height="741" alt="t5 Real-Time Messaging" src="https://github.com/user-attachments/assets/07e6b6e7-cdf9-4ac4-8ae8-440b1c0cfdb0" />
+
 
 - Emoji Toolbar
-(Add Screenshot)
+<img width="687" height="573" alt="t5 Emoji Toolbar" src="https://github.com/user-attachments/assets/4d440d14-bb1b-4ca0-807f-9cd02b7a0924" />
+
 ----------------------------------------------------------------------------------------------------------------------------
 21. Advanced Features Implemented
 - User Authentication
