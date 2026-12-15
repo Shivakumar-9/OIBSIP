@@ -183,19 +183,24 @@ These characters will be removed from the generation pool.
 -----------------------------------------------------------------------------------------------------------------------------------------------
 20. Screenshots
 - Main Dashboard
-(Add Screenshot)
+<img width="847" height="757" alt="t3 Main Dashboard" src="https://github.com/user-attachments/assets/0c042cb3-6e6b-43cf-91ff-5954ae1a5895" />
+
 
 - Password Generation
-(Add Screenshot)
+<img width="846" height="761" alt="t3 Password Generation" src="https://github.com/user-attachments/assets/922ddb21-b805-469e-8475-ad60df2b1db1" />
+
 
 - Strength Meter
-(Add Screenshot)
+<img width="847" height="757" alt="t3 Strength Meter" src="https://github.com/user-attachments/assets/91b1ebf7-7f66-47a8-8f0a-34d19c93236a" />
+
 
 - Password History
-(Add Screenshot)
+<img width="848" height="753" alt="t3 Password History" src="https://github.com/user-attachments/assets/4f61129c-8196-41cc-82b6-ad0b8f610960" />
+
 
 - Custom Rules Configuration
-(Add Screenshot)
+<img width="846" height="757" alt="t3 Custom Rules Configuration" src="https://github.com/user-attachments/assets/2c76b199-0172-4288-842e-97f31c3ad18d" />
+
 -----------------------------------------------------------------------------------------------------------------------------------------------
 21. Advanced Features Implemented
 - Dark Theme GUI
