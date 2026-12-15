@@ -194,22 +194,28 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 20. Screenshots
 - Main Dashboard
-(Add Screenshot)
+<img width="1168" height="846" alt="t4 Main Dashboard" src="https://github.com/user-attachments/assets/18ddb735-c425-48da-9658-7029c7e85f53" />
+
 
 - Current Weather Information
-(Add Screenshot)
+<img width="1177" height="457" alt="t4 Current Weather Information" src="https://github.com/user-attachments/assets/ebb759b5-bf7f-442c-91dd-2f1279c72849" />
+
 
 - Atmospheric Statistics
-(Add Screenshot)
+<img width="1165" height="467" alt="t4 Atmospheric Statistics" src="https://github.com/user-attachments/assets/fe306c65-31f0-456d-9d82-362a480b172b" />
+
 
 - 3-Hour Forecast
-(Add Screenshot)
+<img width="1160" height="837" alt="t4 3-Hour Forecast" src="https://github.com/user-attachments/assets/eb909b13-76e1-4128-a83f-4dc7d844f178" />
+
 
 - 5-Day Forecast
-(Add Screenshot)
+<img width="1162" height="850" alt="t4 5-Day Forecast" src="https://github.com/user-attachments/assets/605b6502-98ce-49b3-b5d9-7a1542e69127" />
+
 
 - Auto Location Detection
-(Add Screenshot)
+<img width="1171" height="846" alt="t4 Auto Location Detection" src="https://github.com/user-attachments/assets/08c8ed88-bece-4ac2-b509-eee1127d4b3c" />
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 21. Advanced Features Implemented
 - Modern Dark UI
