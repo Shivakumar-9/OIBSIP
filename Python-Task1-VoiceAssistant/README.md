@@ -114,7 +114,8 @@
 ------------------------------------------------------------------------------------------------------------------------
 8. Screenshots
 - Voice Assistant Running
-(Add Screenshot Here)
+<img width="1007" height="287" alt="Voice Assistant Running" src="https://github.com/user-attachments/assets/94e12b32-f3e5-42e5-96f9-105cc454dd33" />
+
 
 - Weather Information
 (Add Screenshot Here)
