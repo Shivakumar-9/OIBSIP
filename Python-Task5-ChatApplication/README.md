@@ -1,4 +1,4 @@
-**PulseChat - Multi-Room Messenger**
+###PulseChat - Multi-Room Messenger###
 
 1. Project Overview
 - PulseChat is a real-time multi-room chat application developed using Python as part of the Oasis Infobyte Python Programming Internship.
