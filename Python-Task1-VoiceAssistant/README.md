@@ -118,13 +118,16 @@
 
 
 - Weather Information
-(Add Screenshot Here)
+<img width="915" height="305" alt="Weather Information" src="https://github.com/user-attachments/assets/ff1b4b19-a2c8-4fb7-bf86-76c462462182" />
+
 
 - Reminder Functionality
-(Add Screenshot Here)
+<img width="997" height="450" alt="Reminder Functionality" src="https://github.com/user-attachments/assets/f57f8c8a-ba59-434d-8205-b061ddcba756" />
+
 
 - Custom Commands
-(Add Screenshot Here)
+<img width="548" height="150" alt="Custom Commands" src="https://github.com/user-attachments/assets/e17ed0a8-3bf0-414f-a414-afd9f3944609" />
+
 ------------------------------------------------------------------------------------------------------------------------
 9. Workflow
 - User gives voice or text command.
