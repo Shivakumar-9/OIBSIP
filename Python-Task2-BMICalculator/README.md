@@ -167,19 +167,24 @@
 --------------------------------------------------------------------------------------------------------------------------------
 19. Screenshots
 - Dashboard
-(Add Screenshot)
+<img width="1191" height="813" alt="t2 Dashboard" src="https://github.com/user-attachments/assets/a08f9cd9-7550-4f79-b6f0-76743ee08bec" />
+
 
 - BMI Calculation
-(Add Screenshot)
+<img width="1197" height="812" alt="t2 BMI Calculation" src="https://github.com/user-attachments/assets/8c1f7777-349e-4988-86e9-5071d069ca4a" />
+
 
 - History Records
-(Add Screenshot)
+<img width="1191" height="812" alt="t2 History Records" src="https://github.com/user-attachments/assets/da579e34-eb24-470a-8a44-153e85d2e46f" />
+
 
 - Trend Analytics Chart
-(Add Screenshot)
+<img width="1200" height="812" alt="t2 Trend Analytics Chart" src="https://github.com/user-attachments/assets/d42e4c3b-c78c-4533-a91e-92dc6ca2dd91" />
+
 
 - CSV Export
-(Add Screenshot)
+<img width="672" height="256" alt="t2 CSV Export" src="https://github.com/user-attachments/assets/1483a112-3ad7-4c88-9e00-0e2185d80b92" />
+
 --------------------------------------------------------------------------------------------------------------------------------
 20. Advanced Features Implemented
 - SQLite Database Storage
